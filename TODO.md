@@ -7,15 +7,20 @@
 
 ## 🔲 Outstanding Items
 
-### 1. Type Annotations (`ANN` rule family — 771 warnings)
-These are **informational** and currently suppressed in `pyproject.toml` config. Adding full type annotations is a large follow-up effort.
+### 1. Type Annotations & Mypy Blocking Gate (113 errors across 23 files)
+`mypy app/ --ignore-missing-imports` is temporarily set to `continue-on-error: true` in `.github/workflows/ci.yml` so that pre-existing type debt does not block unit tests, RLS adversarial tests, and edge function deployments.
 
-**Recommended approach**: Enable `ANN` rules file-by-file, starting with public API surfaces:
-```
-backend/app/api/v1/endpoints/*.py  — API endpoints
-backend/app/core/*.py              — Core infrastructure
-backend/app/services/*.py          — Service layer
-```
+**Current Error Breakdown (113 total):**
+- **SQLAlchemy 2.0 Dynamic Declarative Base** (`app/models/digital_twin.py`): 12 errors (`Invalid base class "Base"`)
+- **PEP 484 Implicit Optionals** (`app/api/v1/endpoints/health.py`, `alerts.py`, `trajectory.py`): 10 errors (`Incompatible default for parameter`)
+- **Untyped Container Variables** (`app/services/chat_service.py`, `pattern_recognition.py`): 8 errors (`Need type annotation for list`)
+- **Service Layer Return Annotations** (`app/services/twin_service.py`, `health_assessment.py`): 83 errors
+
+**Roadmap to re-enable mypy as a blocking CI gate:**
+1. Upgrade `Base = declarative_base()` to SQLAlchemy 2.0 `class Base(DeclarativeBase): pass`.
+2. Explicitly annotate optional route parameters as `Optional[T] = None`.
+3. Annotate service collection variables.
+4. Remove `continue-on-error: true` from `.github/workflows/ci.yml`.
 
 ### 2. Optional `ragas` Dependency
 `ragas` is **not** in `requirements.txt` and is only used in the evaluation script (`backend/scripts/evaluate_rag.py`). It's imported inside a `try/except ImportError` guard.
