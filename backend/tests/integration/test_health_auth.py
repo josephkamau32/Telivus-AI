@@ -16,7 +16,6 @@ from fastapi.testclient import TestClient
 from app.core.auth import SupabaseUser, get_current_user
 from app.main import app
 
-
 USER_TEST = SupabaseUser(
     user_id="33333333-3333-3333-3333-333333333333",
     email="patient@example.com",

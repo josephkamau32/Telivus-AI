@@ -17,7 +17,6 @@ from fastapi.testclient import TestClient
 from app.core.auth import SupabaseUser, get_current_user
 from app.main import app
 
-
 # Test users
 USER_ALICE = SupabaseUser(
     user_id="11111111-1111-1111-1111-111111111111",

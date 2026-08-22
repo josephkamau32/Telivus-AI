@@ -17,6 +17,7 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 from fastapi.responses import JSONResponse
+from slowapi.errors import RateLimitExceeded
 
 from app.api.v1.endpoints.digital_twin import router as twin_router
 
@@ -28,7 +29,6 @@ from app.core.logging import setup_logging
 from app.core.monitoring import configure_metrics
 from app.middleware.rate_limiter import custom_rate_limit_handler, limiter, rate_limit_middleware
 from app.services.vector_store_simple import initialize_vector_store
-from slowapi.errors import RateLimitExceeded
 
 # Import sanitizer for request sanitization middleware
 from app.utils.sanitizer import detect_command_injection, detect_sql_injection, validate_and_sanitize_json

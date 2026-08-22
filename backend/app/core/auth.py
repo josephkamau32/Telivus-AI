@@ -19,8 +19,7 @@ from typing import Any, Dict, Optional
 import requests
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
-from jose import jwt, JWTError
-from jose.utils import base64url_decode
+from jose import JWTError, jwt
 from pydantic import BaseModel
 
 logger = logging.getLogger(__name__)
@@ -184,9 +183,9 @@ def verify_supabase_jwt(token: str) -> SupabaseUser:
     # --- 1. Extract kid from token header ---
     try:
         unverified_header = jwt.get_unverified_header(token)
-    except JWTError:
+    except JWTError as err:
         logger.warning("JWT header decode failed")
-        raise credentials_exception
+        raise credentials_exception from err
 
     kid = unverified_header.get("kid")
     alg = unverified_header.get("alg")

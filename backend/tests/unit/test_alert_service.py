@@ -9,7 +9,6 @@ Tests the AlertService class including:
 - Alert analytics retrieval
 """
 
-from datetime import datetime, timedelta
 from unittest.mock import AsyncMock, MagicMock, patch
 
 import pytest
@@ -85,8 +84,6 @@ class TestAlertService:
         """Test that duplicate alerts are removed."""
         from app.models.health import AlertSeverity, AlertType
         from app.models.health import PredictiveAlert as AlertModel
-
-        base_time = datetime.utcnow()
 
         # Create duplicate alerts (same type, user, condition)
         alerts = [

@@ -8,26 +8,22 @@ Proves that the auth system correctly:
 - Handles JWKS key rotation (kid-miss refresh)
 """
 
-import json
-import time
 from datetime import datetime, timedelta, timezone
 from unittest.mock import MagicMock, patch
 
 import pytest
-from cryptography.hazmat.primitives.asymmetric import ec
 from cryptography.hazmat.primitives import serialization
-from fastapi import FastAPI, Depends
+from cryptography.hazmat.primitives.asymmetric import ec
+from fastapi import Depends, FastAPI
 from fastapi.testclient import TestClient
 from jose import jwt as jose_jwt
 
 from app.core.auth import (
     JWKSCache,
     SupabaseUser,
-    get_current_user,
-    verify_supabase_jwt,
     _reset_jwks_cache,
+    get_current_user,
 )
-
 
 # ---------------------------------------------------------------------------
 # Test key pair generation — ES256 (P-256)

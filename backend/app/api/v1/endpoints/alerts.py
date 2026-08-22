@@ -46,12 +46,10 @@ async def generate_alerts(
 ) -> Dict[str, Any]:
     """
     Generate predictive alerts for authenticated user.
-    """
-    user_id = current_user.user_id
 
     Args:
-        user_id: User identifier
         background_tasks: FastAPI background tasks
+        current_user: Authenticated Supabase user
         db: Database session
 
     Returns:
@@ -60,6 +58,7 @@ async def generate_alerts(
     Raises:
         HTTPException: If alert generation fails
     """
+    user_id = current_user.user_id
     try:
         logger.info(f"Generating alerts for user {user_id}")
 
