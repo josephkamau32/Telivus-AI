@@ -16,7 +16,7 @@ import threading
 import time
 from typing import Any, Dict, Optional
 
-import requests  # type: ignore[import-untyped]
+import requests
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from jose import JWTError, jwt
