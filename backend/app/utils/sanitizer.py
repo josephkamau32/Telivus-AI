@@ -15,7 +15,7 @@ import os
 import re
 from typing import Any, Optional
 
-import bleach
+import bleach  # type: ignore[import-untyped]
 
 logger = logging.getLogger(__name__)
 
