@@ -37,7 +37,7 @@ pytest-asyncio==0.21.1
 pytest-cov==4.1.0
 pytest-mock==3.12.0
 httpx==0.25.2
-faker==20.1.0
+faker==40.36.0
 
 # Caching & Performance (NEW - Priority 2)
 redis[hiredis]==5.0.1
