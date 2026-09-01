@@ -158,7 +158,7 @@ jobs:
           pip install pytest psycopg2-binary pytest-asyncio
 
       - name: Setup Supabase CLI
-        uses: supabase/setup-cli@v1
+        uses: supabase/setup-cli@v3
         with:
           version: latest
 
@@ -194,7 +194,7 @@ jobs:
           deno check supabase/functions/initialize-payment/index.ts
 
       - name: Install Supabase CLI
-        uses: supabase/setup-cli@v1
+        uses: supabase/setup-cli@v3
         with:
           version: latest
 
