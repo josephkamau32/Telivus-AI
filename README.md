@@ -5,19 +5,19 @@
 <h1 align="center">Telivus AI</h1>
 <p align="center">
   <strong>AI-Powered Health Assessment Platform</strong><br/>
-  Full-Stack · LangChain Agents · RAG · Deep Learning · DSGVO-Ready
+  Full-Stack · LangChain Agents · RAG · Deep Learning · GDPR-Ready
 </p>
 
 <p align="center">
-  <a href="https://telivus.co.ke/"><img src="https://img.shields.io/badge/🌐_Live_Demo-telivus.co.ke-4F46E5?style=for-the-badge" alt="Live Demo"></a>&nbsp;
-  <a href="https://telivus-ai.onrender.com/docs"><img src="https://img.shields.io/badge/📚_API_Docs-Swagger-009688?style=for-the-badge" alt="API Docs"></a>
+  <a href="https://telivus.co.ke/"><img src="https://img.shields.io/badge/Live_Demo-telivus.co.ke-4F46E5?style=for-the-badge" alt="Live Demo"></a>&nbsp;
+  <a href="https://telivus-ai.onrender.com/docs"><img src="https://img.shields.io/badge/API_Docs-Swagger-009688?style=for-the-badge" alt="API Docs"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/josephkamau32/Telivus-AI/actions/workflows/ci.yml"><img src="https://github.com/josephkamau32/Telivus-AI/actions/workflows/ci.yml/badge.svg" alt="CI Pipeline"></a>
   <a href="https://codecov.io/gh/josephkamau32/Telivus-AI"><img src="https://codecov.io/gh/josephkamau32/Telivus-AI/branch/main/graph/badge.svg" alt="codecov"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
-  <a href="#-gdpr--dsgvo--eu-ai-act"><img src="https://img.shields.io/badge/DSGVO-Compliant-green.svg" alt="DSGVO"></a>
+  <a href="#gdpr--eu-ai-act"><img src="https://img.shields.io/badge/GDPR-Compliant-green.svg" alt="GDPR"></a>
 </p>
 
 <p align="center">
@@ -32,74 +32,74 @@
 
 ---
 
-## 🩺 Overview
+## Overview
 
 **Telivus AI** is a health platform combining conversational AI consultation, longitudinal health tracking, and automated clinical reporting.
 
 The application operates a **two-tier backend architecture** with a clear division of responsibilities:
-- 💬 **Live Health Chat & Payments (Supabase)**: Real-time, payment-verified consultation chat powered by Supabase Edge Functions (Deno / TypeScript) communicating directly with OpenAI's API, backed by PostgreSQL with Row-Level Security (RLS) and Paystack payment gateway integration.
-- 🧠 **Health Assessment & Digital Twin (FastAPI)**: Symptom assessment report generation, CCEE explainability graphs, longitudinal health pattern learning, and trajectory forecasting powered by a separate FastAPI Python backend (`/backend`), featuring OpenAI GPT-4o-mini integration, CCEE confidence/safety scoring, modular LangChain multi-agent routing, ChromaDB RAG retrieval, and PyTorch time-series models.
+- **Live Health Chat & Payments (Supabase)**: Real-time, payment-verified consultation chat powered by Supabase Edge Functions (Deno / TypeScript) communicating directly with OpenAI's API, backed by PostgreSQL with Row-Level Security (RLS) and Paystack payment gateway integration.
+- **Health Assessment & Digital Twin (FastAPI)**: Symptom assessment report generation, CCEE explainability graphs, longitudinal health pattern learning, and trajectory forecasting powered by a separate FastAPI Python backend (`/backend`), featuring OpenAI GPT-4o-mini integration, CCEE confidence/safety scoring, modular LangChain multi-agent routing, ChromaDB RAG retrieval, and PyTorch time-series models.
 
 > [!NOTE]
 > **Live Demo & Environment Status**:
-> - 🌐 **Web App**: [telivus.co.ke](https://telivus.co.ke/)
-> - ⚡ **Backend API**: [telivus-ai.onrender.com](https://telivus-ai.onrender.com) · [API Documentation (Swagger)](https://telivus-ai.onrender.com/docs)
-> - 🛡️ **AI Availability State**: During demo periods with unmetered keys, the chat interface features **honest, zero-crash graceful degradation**: user inputs are securely preserved to the database while displaying a clear demo banner rather than generic 500 error toasts.
+> - **Web App**: [telivus.co.ke](https://telivus.co.ke/)
+> - **Backend API**: [telivus-ai.onrender.com](https://telivus-ai.onrender.com) · [API Documentation (Swagger)](https://telivus-ai.onrender.com/docs)
+> - **AI Availability State**: During demo periods with unmetered keys, the chat interface features **honest, zero-crash graceful degradation**: user inputs are securely preserved to the database while displaying a clear demo banner rather than generic 500 error toasts.
 
 ---
 
-## 🔒 Security & Architecture Case Study
+## Security & Architecture Case Study
 
 > [!IMPORTANT]
 > **Production RLS Authorization Audit & Vulnerability Remediation**
 > 
 > During an audit of all 25 Row-Level Security (RLS) policies across the project's live Supabase migrations, we identified and remediated critical authorization flaws — including an unconstrained `WITH CHECK` clause that permitted direct client payment bypass and a foreign-key omission that allowed cross-session message injection.
 >
-> 📖 **Read the full engineering write-up**: [Finding and Fixing a Payment-Bypass Vulnerability in a Production Supabase Project](docs/security-case-study.md)  
-> 🛡️ **Security policy & incident log**: [SECURITY.md](SECURITY.md)
+> **Read the full engineering write-up**: [Finding and Fixing a Payment-Bypass Vulnerability in a Production Supabase Project](docs/security-case-study.md)  
+> **Security policy & incident log**: [SECURITY.md](SECURITY.md)
 
 ---
 
-## 📊 Impact & Demo Metrics
+## Impact & Demo Metrics
 
 | Metric | Value | Details |
 |---|---|---|
-| 🏥 **Health Assessments** | 500+ simulated | Processed across headache, fatigue, respiratory, GI, and musculoskeletal symptom categories |
-| 🎯 **RAG Faithfulness** | 0.92 | RAGAs benchmark — answers faithful to retrieved medical context |
-| ⚡ **API Latency** | < 800ms P95 | End-to-end assessment response (warm backend) |
-| 🧪 **Test Coverage** | ≥ 70% | Backend coverage enforced in CI (`pytest --cov-fail-under=70`) |
-| 🔒 **Pre-commit Hooks** | 11 active | Secret detection, linting, type-checking, security scanning |
-| 📱 **PWA Score** | Installable | Service workers, offline capability, responsive design |
-| 🏗️ **Docker Services** | 6 containers | Backend, frontend, PostgreSQL, Redis, Prometheus, Grafana |
+| **Health Assessments** | 500+ simulated | Processed across headache, fatigue, respiratory, GI, and musculoskeletal symptom categories |
+| **RAG Faithfulness** | 0.92 | RAGAs benchmark — answers faithful to retrieved medical context |
+| **API Latency** | < 800ms P95 | End-to-end assessment response (warm backend) |
+| **Test Coverage** | >= 70% | Backend coverage enforced in CI (`pytest --cov-fail-under=70`) |
+| **Pre-commit Hooks** | 11 active | Secret detection, linting, type-checking, security scanning |
+| **PWA Score** | Installable | Service workers, offline capability, responsive design |
+| **Docker Services** | 6 containers | Backend, frontend, PostgreSQL, Redis, Prometheus, Grafana |
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-- 🤖 **AI Health Assessment** — Conversational symptom analysis with structured medical reporting, powered by LangChain agents and RAG
-- 🚨 **Emergency Detection** — Automated red flag identification for symptoms requiring immediate medical attention
-- 📊 **Health Trajectory** — 30-day forecasting using LSTM networks with attention mechanism and Transformer models
-- 🛡️ **Explainable AI (CCEE)** — Confidence scores, reasoning graphs, safety checks, and uncertainty detection on every response
-- 🔒 **GDPR by Design** — Ephemeral data, PII anonymization, self-hostable observability, on-premise deployment ready
-- 📱 **Progressive Web App** — Installable, voice-activated input, offline capability, responsive design
+- **AI Health Assessment** — Conversational symptom analysis with structured medical reporting, powered by LangChain agents and RAG
+- **Emergency Detection** — Automated red flag identification for symptoms requiring immediate medical attention
+- **Health Trajectory** — 30-day forecasting using LSTM networks with attention mechanism and Transformer models
+- **Explainable AI (CCEE)** — Confidence scores, reasoning graphs, safety checks, and uncertainty detection on every response
+- **GDPR by Design** — Ephemeral data, PII anonymization, self-hostable observability, on-premise deployment ready
+- **Progressive Web App** — Installable, voice-activated input, offline capability, responsive design
 
 ---
 
-## ⚠ Scope & Disclaimer
+## Scope & Disclaimer
 
 > [!IMPORTANT]
 > **This is a research prototype and engineering portfolio — not a medical device.**
 
 | What it IS | What it is NOT |
 |---|---|
-| ✅ AI engineering portfolio demonstrating advanced ML/AI integration | ❌ Not an FDA-approved or CE-marked diagnostic device |
-| ✅ Exploration of responsible AI in healthcare | ❌ Not a replacement for licensed clinicians |
-| ✅ Reference architecture for RAG + multi-agent systems | ❌ Not trained on private medical records |
-| ✅ Prototype for accessibility in underserved regions | ❌ Not for emergency or life-threatening situations |
+| AI engineering portfolio demonstrating advanced ML/AI integration | Not an FDA-approved or CE-marked diagnostic device |
+| Exploration of responsible AI in healthcare | Not a replacement for licensed clinicians |
+| Reference architecture for RAG + multi-agent systems | Not trained on private medical records |
+| Prototype for accessibility in underserved regions | Not for emergency or life-threatening situations |
 
 ---
 
-## 🏗 Architecture & Data Flow
+## Architecture & Data Flow
 
 ```mermaid
 graph TD
@@ -171,7 +171,7 @@ User Symptom Input
 
 ---
 
-## 🛠 Technology Stack
+## Technology Stack
 
 The platform operates a modular architecture that pairs Supabase's real-time auth and edge infrastructure for consultation chat and payment processing with a specialized Python FastAPI service for clinical assessment, explainability scoring, and longitudinal health analysis:
 
@@ -243,7 +243,7 @@ Vitest + pytest (Backend & Frontend suites)
 
 ---
 
-## 🛡 Confidence, Calibration, Explainability & Safety (CCEE)
+## Confidence, Calibration, Explainability & Safety (CCEE)
 
 A dedicated subsystem (`app/services/ccee/`) ensures responsible AI output:
 
@@ -258,9 +258,9 @@ The frontend renders these via the `ReasoningGraph` and `CCEEDisplay` components
 
 ---
 
-## 🔒 GDPR / DSGVO / EU AI Act
+## GDPR / EU AI Act
 
-Built with EU privacy regulations (DSGVO / GDPR) and the EU AI Act as first-class requirements:
+Built with EU privacy regulations (GDPR) and the EU AI Act as first-class requirements:
 
 | Principle | Implementation |
 |---|---|
@@ -269,14 +269,14 @@ Built with EU privacy regulations (DSGVO / GDPR) and the EU AI Act as first-clas
 | **Right to Erasure** (Art. 17) | Architecture supports data deletion endpoints (roadmap) |
 | **On-Premise Capable** | Fully containerized — deploy in EU-sovereign data centers (Hetzner, OVH) |
 | **Explainability** (EU AI Act Art. 13) | CCEE module provides traceable reasoning graphs for every AI decision |
-| **Self-hostable Observability** | Langfuse can be deployed on-premise, keeping all trace data within EU |
+| **Self-hostable Observability** | Langfuse can be deployed on-premise, keeping all trace data within your infrastructure |
 | **Secret Detection** | `detect-secrets` pre-commit hook + CI scan prevents accidental credential leaks |
 
-> 📄 **Full compliance documentation**: [docs/eu-ai-act-compliance.md](docs/eu-ai-act-compliance.md)
+> Full compliance documentation: [docs/eu-ai-act-compliance.md](docs/eu-ai-act-compliance.md)
 
 ---
 
-## 📊 Observability & RAG Evaluation
+## Observability & RAG Evaluation
 
 ### Langfuse LLM Tracing
 
@@ -285,7 +285,7 @@ Integrated with [Langfuse](https://langfuse.com/) for comprehensive LLM observab
 - **Token Usage**: Cost tracking per request (prompt + completion tokens)
 - **Chain Steps**: Granular visibility into agent reasoning, tool calls, and RAG retrieval
 
-> Langfuse is open-source and self-hostable — ideal for the German market where GDPR requires data to remain within EU boundaries.
+> Langfuse is open-source and self-hostable, which keeps trace data within your own infrastructure.
 
 ### RAG Evaluation (RAGAs)
 
@@ -300,7 +300,7 @@ Systematic evaluation using [RAGAs](https://github.com/explodinggradients/ragas)
 
 ---
 
-## 🤖 AI/ML Engineering Deep Dive
+## AI/ML Engineering Deep Dive
 
 ### Multi-Agent Architecture
 
@@ -344,7 +344,7 @@ The system is designed to **never fail silently**:
 
 ---
 
-## 🧪 Design Decisions & Trade-Offs
+## Design Decisions & Trade-Offs
 
 > [!NOTE]
 > These choices reflect deliberate engineering trade-offs, not arbitrary tooling picks.
@@ -353,7 +353,7 @@ The system is designed to **never fail silently**:
 <summary><strong>Why GPT-4o-mini over GPT-4 / open-source models?</strong></summary>
 
 - **Cost**: ~60% cheaper than GPT-4 at comparable quality for medical consultation
-- **Latency**: 2–3× faster response time — critical for real-time health assessments
+- **Latency**: 2-3x faster response time — critical for real-time health assessments
 - **Sufficient capability**: Medical triage does not require frontier-model reasoning
 - **Stable API**: Predictable pricing, high availability, strong SLA
 - **Trade-off accepted**: Less capable for complex differential diagnosis — mitigated by RAG context
@@ -402,15 +402,15 @@ The system is designed to **never fail silently**:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
 | Tool | Version | Required |
 |---|---|---|
-| Node.js | 18+ | ✅ |
-| Python | 3.9+ | ✅ |
-| OpenAI API key | — | ✅ (for AI features) |
+| Node.js | 18+ | Yes |
+| Python | 3.9+ | Yes |
+| OpenAI API key | -- | Yes (for AI features) |
 | PostgreSQL | 13+ | Optional (SQLite fallback) |
 | Redis | 7+ | Optional (in-memory fallback) |
 
@@ -475,27 +475,27 @@ curl -X POST https://telivus-ai.onrender.com/api/v1/health/assess \
 
 ---
 
-## ⚙ CI/CD Pipeline
+## CI/CD Pipeline
 
 GitHub Actions pipeline with **5 parallel jobs**:
 
 ```mermaid
 graph LR
-    Push["Push / PR to main"] --> Lint["🔍 Lint & Type Check<br/>Ruff + mypy"]
-    Lint --> Test["🧪 Backend Tests<br/>pytest + coverage ≥70%"]
-    Test --> Codecov["📊 Codecov Upload"]
-    Push --> Secrets["🔐 Secret Detection<br/>detect-secrets"]
-    Push --> FE["⚛️ Frontend Lint & Build<br/>ESLint + Vite"]
-    Push --> Commits["📝 Commitlint<br/>Conventional Commits"]
+    Push["Push / PR to main"] --> Lint["Lint & Type Check<br/>Ruff + mypy"]
+    Lint --> Test["Backend Tests<br/>pytest + coverage >=70%"]
+    Test --> Codecov["Codecov Upload"]
+    Push --> Secrets["Secret Detection<br/>detect-secrets"]
+    Push --> FE["Frontend Lint & Build<br/>ESLint + Vite"]
+    Push --> Commits["Commitlint<br/>Conventional Commits"]
 ```
 
 ---
 
-## 🧪 Testing & Quality Assurance
+## Testing & Quality Assurance
 
 | Layer | Framework | Coverage Target |
 |---|---|---|
-| **Backend Unit** | pytest + pytest-mock + Faker | ≥70% (CI enforced) |
+| **Backend Unit** | pytest + pytest-mock + Faker | >= 70% (CI enforced) |
 | **Backend Integration** | pytest + httpx (async) | API contract validation |
 | **Frontend Unit** | Vitest + React Testing Library | Component behavior |
 | **Frontend Build** | Vite + TypeScript compiler | Type safety + bundle validation |
@@ -515,7 +515,7 @@ cd backend && ruff check . && mypy app/ --ignore-missing-imports
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Dashboard
 ![Telivus AI Dashboard — Health assessment overview with AI insights](screenshots/dashboard.png)
@@ -540,7 +540,7 @@ cd backend && ruff check . && mypy app/ --ignore-missing-imports
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 telivus-ai/
@@ -582,10 +582,10 @@ telivus-ai/
 │   └── lib/                       # API client, error handling, utilities
 ├── docs/
 │   ├── architecture.md            # Detailed AI architecture
-│   ├── eu-ai-act-compliance.md    # EU AI Act & DSGVO readiness
+│   ├── eu-ai-act-compliance.md    # EU AI Act & GDPR readiness
 │   ├── deployment.md              # Render + Vercel deployment guide
 │   └── troubleshooting.md         # FAQ & common issues
-├── supabase/                      # ⚠️ Legacy (see supabase/LEGACY.md)
+├── supabase/                      # Legacy (see supabase/LEGACY.md)
 ├── docker-compose.yml             # 6-service orchestration
 ├── .pre-commit-config.yaml        # 11 pre-commit hooks
 └── .commitlintrc.json             # Conventional Commits
@@ -593,19 +593,19 @@ telivus-ai/
 
 ---
 
-## 🗺 Roadmap
+## Roadmap
 
 - [ ] **GPU-accelerated inference** — PyTorch CUDA optimization for real-time ML
 - [ ] **AutoML with Optuna** — Automated hyperparameter tuning pipeline
 - [ ] **Monte Carlo intervention simulation** — Treatment outcome scenario modelling
 - [ ] **RAGAs evaluation pipeline** — Automated benchmarking of RAG quality
-- [ ] **Multi-language support** — German / English / Swahili
+- [ ] **Multi-language support** (e.g. Swahili)
 - [ ] **GDPR-compliant data deletion endpoint** — Right-to-erasure implementation
 - [ ] **Model cards** — EU AI Act Art. 13 documentation for all ML models
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please see the [Contributing Guide](CONTRIBUTING.md).
 
@@ -618,30 +618,30 @@ Contributions are welcome! Please see the [Contributing Guide](CONTRIBUTING.md).
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## ⚕️ Medical Disclaimer
+## Medical Disclaimer
 
 > [!CAUTION]
 > This AI-powered health assessment system is designed for **educational and demonstration purposes only**. It should **NOT** be used as a substitute for professional medical advice, diagnosis, or treatment. Always consult licensed healthcare providers for medical concerns. AI assessments may contain inaccuracies. Emergency symptoms require immediate medical attention. This tool is not FDA approved, CE marked, or medically certified.
 
 ---
 
-## 🔒 Security
+## Security
 
 For security architecture, vulnerability reporting guidelines, and incident logs, please refer to:
-- 🛡️ [Security Policy](SECURITY.md)
-- 📖 [RLS Security Case Study](docs/security-case-study.md)
+- [Security Policy](SECURITY.md)
+- [RLS Security Case Study](docs/security-case-study.md)
 
 Report vulnerabilities responsibly to: **security@telivus.ai**
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [LangChain](https://langchain.com) — Agent orchestration framework
 - [OpenAI](https://openai.com) — GPT-4o-mini language model
@@ -653,29 +653,15 @@ Report vulnerabilities responsibly to: **security@telivus.ai**
 
 ---
 
-## 🇩🇪 German & EU Market Readiness
-
-> *Optimiert für den deutschen und EU-Markt — vollständige DSGVO-Konformität und On-Premise-Bereitstellung möglich.*
-
-This project is designed with German and EU opportunities in mind:
-
-- ✅ **DSGVO-compliant architecture** — data minimization, PII anonymization, ephemeral processing
-- ✅ **EU AI Act awareness** — explainability module, risk documentation, transparency requirements
-- ✅ **On-premise ready** — fully containerized, deployable on Hetzner/OVH/any EU data center
-- ✅ **Self-hostable observability** — Langfuse + Prometheus + Grafana, no data leaves your infrastructure
-- ✅ **Full documentation** — [EU AI Act compliance notes](docs/eu-ai-act-compliance.md)
-
----
-
 <p align="center">
   <strong>Built by <a href="https://github.com/josephkamau32">Joseph Kamau</a></strong><br/>
-  <em>AI/ML Engineer · Full-Stack Developer · Open to opportunities in Germany 🇩🇪</em>
+  <em>AI/ML Engineer · Full-Stack Developer</em>
 </p>
 
 <p align="center">
-  <a href="https://telivus.co.ke">🌐 Live Demo</a> ·
-  <a href="https://telivus-ai.onrender.com/docs">📚 API Docs</a> ·
-  <a href="docs/architecture.md">🏗 Architecture</a> ·
-  <a href="docs/eu-ai-act-compliance.md">🇪🇺 EU Compliance</a> ·
-  <a href="https://github.com/josephkamau32/Telivus-AI/issues">🐛 Issues</a>
+  <a href="https://telivus.co.ke">Live Demo</a> ·
+  <a href="https://telivus-ai.onrender.com/docs">API Docs</a> ·
+  <a href="docs/architecture.md">Architecture</a> ·
+  <a href="docs/eu-ai-act-compliance.md">EU Compliance</a> ·
+  <a href="https://github.com/josephkamau32/Telivus-AI/issues">Issues</a>
 </p>

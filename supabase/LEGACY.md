@@ -1,4 +1,4 @@
-# ⚠️ Legacy: Supabase Edge Functions
+# Legacy: Supabase Edge Functions
 
 This folder contains the **original Supabase + Gemini architecture** from the first version of Telivus AI.
 

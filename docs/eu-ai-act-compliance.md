@@ -1,4 +1,4 @@
-# EU AI Act Compliance & DSGVO Readiness
+# EU AI Act Compliance & GDPR Readiness
 
 > **Telivus AI is designed as an engineering portfolio demonstrating responsible AI practices aligned with European regulatory frameworks.**
 
@@ -21,11 +21,11 @@ Under the [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) (Regulatio
 
 ---
 
-## DSGVO (GDPR) — Data Protection by Design
+## GDPR — Data Protection by Design
 
 ### Article 5 Principles — Implementation Mapping
 
-| DSGVO Principle | Implementation |
+| GDPR Principle | Implementation |
 |---|---|
 | **Lawfulness** (Art. 6) | Consent-based processing; no health data stored without user action |
 | **Data Minimization** (Art. 5(1)(c)) | User queries are ephemeral — not persisted beyond the session |
@@ -75,7 +75,7 @@ Users can inspect:
 
 Telivus AI is fully containerized and can be deployed in EU-sovereign infrastructure:
 
-### Hetzner Cloud (Germany-based)
+### Hetzner Cloud
 ```bash
 # Deploy to Hetzner Cloud with Docker Compose
 ssh user@your-hetzner-server

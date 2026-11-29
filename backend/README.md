@@ -2,7 +2,7 @@
 
 Advanced AI-powered health assessment platform backend built with FastAPI, LangChain, and modern Python technologies.
 
-## 🚀 Features
+## Features
 
 - **AI-Powered Health Assessments**: LangChain agents with GPT-4o-mini for intelligent medical analysis
 - **RAG System**: Vector database integration for medical knowledge retrieval
@@ -12,7 +12,7 @@ Advanced AI-powered health assessment platform backend built with FastAPI, LangC
 - **Security First**: JWT authentication and data protection
 - **Scalable Architecture**: Designed for production deployment
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Framework**: FastAPI (ASGI) with async support
 - **AI/ML**: LangChain, OpenAI GPT-4o-mini, ChromaDB
@@ -21,14 +21,14 @@ Advanced AI-powered health assessment platform backend built with FastAPI, LangC
 - **Validation**: Pydantic with comprehensive schemas
 - **Documentation**: Auto-generated OpenAPI/Swagger docs
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Python 3.9+
 - PostgreSQL 13+
 - Redis (optional, for caching)
 - OpenAI API key (for AI features)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone and Setup
 
@@ -89,7 +89,7 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 - **Health Check**: http://localhost:8000/health
 - **API Base**: http://localhost:8000/api/v1
 
-## 📚 API Endpoints
+## API Endpoints
 
 ### Health Assessment
 
@@ -159,7 +159,7 @@ Content-Type: application/json
 }
 ```
 
-## 🤖 AI Architecture
+## AI Architecture
 
 ### Multi-Agent System
 
@@ -176,7 +176,7 @@ The backend implements a sophisticated multi-agent architecture:
 - **Knowledge Base**: 20+ medical topics with structured information
 - **Context Enhancement**: Relevant medical knowledge injected into prompts
 
-## 🧪 Testing
+## Testing
 
 ### Run Tests
 
@@ -200,7 +200,7 @@ curl -X POST http://localhost:8000/api/v1/health/assess \
   -d '{"feeling":"good","symptom_assessment":{"symptoms":["headache"]},"patient_info":{"age":30}}'
 ```
 
-## 🚀 Production Deployment
+## Production Deployment
 
 ### Docker Deployment
 
@@ -259,7 +259,7 @@ OPENAI_API_KEY=your-production-openai-key
 ALLOWED_HOSTS=yourdomain.com,api.yourdomain.com
 ```
 
-## 🔒 Security
+## Security
 
 - **API Key Management**: Secure OpenAI API key handling
 - **Input Validation**: Comprehensive Pydantic validation
@@ -267,7 +267,7 @@ ALLOWED_HOSTS=yourdomain.com,api.yourdomain.com
 - **CORS Configuration**: Proper cross-origin handling
 - **Error Handling**: No sensitive information in error responses
 
-## 📊 Monitoring
+## Monitoring
 
 ### Health Checks
 
@@ -281,7 +281,7 @@ ALLOWED_HOSTS=yourdomain.com,api.yourdomain.com
 - **Log Levels**: Configurable logging levels
 - **Performance Monitoring**: Request timing and metrics
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -289,14 +289,14 @@ ALLOWED_HOSTS=yourdomain.com,api.yourdomain.com
 4. Add tests
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## ⚠️ Medical Disclaimer
+## Medical Disclaimer
 
 This AI-powered health assessment system is for informational purposes only and should not replace professional medical advice, diagnosis, or treatment. Always consult with licensed healthcare providers for medical concerns.
 
 ---
 
-**Built with ❤️ for better healthcare accessibility**
+**Built for better healthcare accessibility**

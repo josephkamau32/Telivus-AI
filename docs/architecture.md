@@ -1,6 +1,6 @@
 # Telivus AI - Advanced Health Assessment Platform
 
-## 🏗️ **Architecture Overview**
+## **Architecture Overview**
 
 Telivus AI is a cutting-edge AI-powered health assessment platform that combines modern web technologies with advanced artificial intelligence to provide personalized medical insights.
 
@@ -20,7 +20,7 @@ Telivus AI is a cutting-edge AI-powered health assessment platform that combines
                         User Experience
 ```
 
-## 🛠️ **Technology Stack**
+## **Technology Stack**
 
 ### **Frontend (React/TypeScript)**
 - **Framework**: React 18 with TypeScript
@@ -44,7 +44,7 @@ Telivus AI is a cutting-edge AI-powered health assessment platform that combines
 - **Embeddings**: Sentence Transformers (all-MiniLM-L6-v2)
 - **Prompt Engineering**: Structured medical assessment prompts
 
-## 🤖 **AI Architecture**
+## **AI Architecture**
 
 ### **Multi-Agent System**
 
@@ -72,7 +72,7 @@ Patient Query → Vector Search → Relevant Medical Knowledge → LLM → Perso
 - **Similarity Search**: Cosine similarity with top-k retrieval
 - **Context Window**: Optimized for GPT-4o-mini (1500 tokens)
 
-## 📊 **Data Flow**
+## **Data Flow**
 
 ### **Health Assessment Flow**
 
@@ -96,7 +96,7 @@ Patient Query → Vector Search → Relevant Medical Knowledge → LLM → Perso
    - Lifestyle advice
    - When to seek help guidance
 
-## 🔒 **Security & Compliance**
+## **Security & Compliance**
 
 ### **Data Protection**
 - **Encryption**: All sensitive data encrypted at rest/transit
@@ -109,7 +109,7 @@ Patient Query → Vector Search → Relevant Medical Knowledge → LLM → Perso
 - **Rate Limiting**: Prevents API abuse
 - **Content Filtering**: Medical accuracy validation
 
-## 🚀 **Deployment Architecture**
+## **Deployment Architecture**
 
 ### **Production Setup**
 
@@ -132,7 +132,7 @@ Patient Query → Vector Search → Relevant Medical Knowledge → LLM → Perso
 - **Database**: PostgreSQL with persistent volumes
 - **AI Services**: Isolated containers for scalability
 
-## 📈 **Performance Optimization**
+## **Performance Optimization**
 
 ### **Caching Strategy**
 - **Report Caching**: 24-hour cache for similar assessments
@@ -145,7 +145,7 @@ Patient Query → Vector Search → Relevant Medical Knowledge → LLM → Perso
 - **Rate Limiting**: Prevents system overload
 - **Horizontal Scaling**: Stateless design for scaling
 
-## 🧪 **Testing Strategy**
+## **Testing Strategy**
 
 ### **Unit Tests**
 - Component testing with React Testing Library
@@ -162,7 +162,7 @@ Patient Query → Vector Search → Relevant Medical Knowledge → LLM → Perso
 - Medical content verification
 - Fallback mechanism testing
 
-## 📚 **API Documentation**
+## **API Documentation**
 
 ### **Core Endpoints**
 
@@ -212,7 +212,7 @@ Content-Type: application/json
 }
 ```
 
-## 🔧 **Development Setup**
+## **Development Setup**
 
 ### **Prerequisites**
 - Node.js 18+ and npm
@@ -245,7 +245,7 @@ DATABASE_URL=postgresql://user:password@localhost/telivus_ai
 REDIS_URL=redis://localhost:6379
 ```
 
-## 🎯 **Key Features**
+## **Key Features**
 
 ### **User Experience**
 - **Progressive Web App**: Installable on mobile devices
@@ -267,7 +267,7 @@ REDIS_URL=redis://localhost:6379
 - **Safety First**: Conservative recommendations
 - **Professional Standards**: Healthcare provider collaboration
 
-## 🏆 **Portfolio Highlights**
+## **Portfolio Highlights**
 
 This project demonstrates expertise in:
 
@@ -278,7 +278,7 @@ This project demonstrates expertise in:
 - **Production Readiness**: Security, testing, deployment
 - **Medical Domain**: Healthcare application development
 
-## 🚀 **Future Enhancements**
+## **Future Enhancements**
 
 ### **Phase 2 Features**
 - Real-time chat with AI health assistant
@@ -301,6 +301,6 @@ This project demonstrates expertise in:
 
 ---
 
-**Built with ❤️ for better healthcare accessibility**
+**Built for better healthcare accessibility**
 
 *Disclaimer: This is an educational demonstration. Always consult licensed healthcare professionals for medical advice.*

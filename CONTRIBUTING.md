@@ -363,4 +363,4 @@ Contributors are recognized in:
 
 ---
 
-Thank you for contributing to Telivus AI! 🚀
+Thank you for contributing to Telivus AI!

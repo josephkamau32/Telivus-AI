@@ -1,7 +1,7 @@
 # Telivus AI Comprehensive Engineering Audit
 
 **Audit date:** 2026-08-19  
-**Scope:** React/Vite frontend, FastAPI backend, Supabase Edge Functions and migrations, AI/RAG/CCEE services, payments, Docker/CI, tests, SEO, accessibility, privacy, and Germany/EU readiness.  
+**Scope:** React/Vite frontend, FastAPI backend, Supabase Edge Functions and migrations, AI/RAG/CCEE services, payments, Docker/CI, tests, SEO, accessibility, privacy, and EU readiness.  
 **Method:** Read-only source review, targeted dependency/configuration inspection, repository-wide searches, and local validation. No application code was intentionally modified.
 
 ## Executive Verdict
@@ -225,9 +225,9 @@ Specific follow-up checks:
 - Add drift detection, retraining criteria, subgroup fairness analysis, and a delete/rebuild mechanism for a user’s data.
 - Never use a shared default identity or mock response in a production learning path.
 
-## Privacy, Security, and Germany/EU Readiness
+## Privacy, Security, and EU Readiness
 
-This report is not legal advice. Health data is special-category personal data under GDPR. A credible Germany-facing project should include:
+This report is not legal advice. Health data is special-category personal data under GDPR. A production-ready EU-facing project should include:
 
 1. A data inventory and records of processing: inputs, outputs, logs, cache, backups, analytics, support, and provider transfers.
 2. Purpose limitation, lawful basis, explicit consent where applicable, withdrawal, retention periods, deletion, export, correction, and objection workflows.
@@ -236,7 +236,7 @@ This report is not legal advice. Health data is special-category personal data u
 5. DPIA for health profiling/AI; threat model using STRIDE plus LINDDUN privacy analysis.
 6. EU AI Act classification assessment, human oversight, logging, transparency, risk management, technical documentation, and post-market monitoring where applicable.
 7. Medical-device boundary assessment under MDR. Do not imply diagnosis, treatment, or CE readiness without formal assessment.
-8. German UX: German translation reviewed by a native speaker, emergency numbers and escalation wording appropriate to Germany, European date/time conventions, accessible consent text, and a visible privacy contact/DPO path.
+8. Localization and regional UX: native-reviewed translations for target locales, region-appropriate emergency numbers and escalation wording, standard local date/time conventions, accessible consent text, and a visible privacy contact/DPO path.
 9. Security incident response, breach notification workflow, vulnerability disclosure, backup restoration tests, and business continuity targets.
 
 ## SEO, Accessibility, and Product Discoverability
@@ -262,7 +262,7 @@ This report is not legal advice. Health data is special-category personal data u
 
 Run axe and Lighthouse in CI across landing, auth, assessment, chat, dashboard, and report routes. Verify keyboard navigation, focus return after dialogs, semantic headings, labels, error association, `aria-live` for streaming/chat/status updates, color contrast, reduced motion, screen-reader table/chart alternatives, and consent/payment accessibility. Review image alt text such as [OptimizedImage.tsx](src/components/OptimizedImage.tsx#L65-L80) based on whether each image is decorative or informative.
 
-## Portfolio Enhancements for German Hiring Managers
+## Engineering Portfolio Enhancements
 
 The most persuasive improvement is not adding more features; it is showing engineering judgment and evidence.
 
@@ -272,7 +272,7 @@ The most persuasive improvement is not adding more features; it is showing engin
 - Show an evaluation dashboard with reproducible commands and fixed dataset versions.
 - Add OpenTelemetry traces with privacy-safe attributes and a cost-per-assessment metric.
 - Add CI gates for type checking, dependency CVEs, SBOM, secret scanning, container scanning, migrations, contract tests, and accessibility.
-- Add German/English localization, GDPR self-service controls, and a transparent “not medical advice” workflow.
+- Add multi-language localization, GDPR self-service controls, and a transparent “not medical advice” workflow.
 - Include a short demo mode that is unmistakably labeled and cannot be enabled by accidental production fallback.
 - Use semantic commit history, ADRs, changelog entries, and a release checklist to demonstrate team-ready delivery.
 
@@ -317,10 +317,10 @@ The most persuasive improvement is not adding more features; it is showing engin
 4. Add Playwright, axe, Lighthouse, API contract, RLS integration, and load tests.
 5. Fix the 111 lint warnings or document narrowly justified exceptions.
 
-### Phase 5: Germany-ready product, weeks 6-10
+### Phase 5: Compliance and localization, weeks 6-10
 
 1. Complete DPIA, processor/transfer review, AI Act/MDR assessment, and incident process.
-2. Add German localization and Germany-appropriate emergency/privacy UX.
+2. Add multi-language localization and region-appropriate emergency/privacy UX.
 3. Publish transparent public documentation and SEO-safe routes.
 4. Produce a portfolio case study showing the original vulnerability, remediation, tests, metrics, and remaining limitations.
 
@@ -339,4 +339,4 @@ The most persuasive improvement is not adding more features; it is showing engin
 
 ## Final Assessment
 
-Telivus AI can become an excellent Germany-oriented AI/ML security portfolio project because it contains real trade-offs rather than a toy CRUD surface. The strongest story is a disciplined transformation: identify the identity and payment flaws, prove the fixes with adversarial tests, make model behavior measurable, and document privacy and clinical boundaries honestly. Until that work is complete, present it as a research prototype and engineering case study, not a compliant medical product.
+Telivus AI can become a strong AI/ML security portfolio project because it contains real trade-offs rather than a toy CRUD surface. The strongest story is a disciplined transformation: identify the identity and payment flaws, prove the fixes with adversarial tests, make model behavior measurable, and document privacy and clinical boundaries honestly. Until that work is complete, present it as a research prototype and engineering case study, not a compliant medical product.

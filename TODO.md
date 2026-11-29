@@ -1,11 +1,11 @@
 # Remaining Technical Debt
 
-## ✅ Completed
+## Completed
 - [x] **Dependency conflict resolved**: `langfuse<2.0` (→ 1.14.0) avoids `anyio>=4.4.0` conflict with `fastapi==0.104.1`
 - [x] **Ruff lint**: All 50 substantive errors fixed (B904 ×36, E402 ×6, B025 ×1, F401 ×1, C901 ×4, plus 2 E402 noqa suppressions for intentional late imports)
 - [x] **prometheus-fastapi-instrumentator==6.1.0** pinned (compatible with starlette 0.27.0)
 
-## 🔲 Outstanding Items
+## Outstanding Items
 
 ### 1. Type Annotations & Mypy Blocking Gate (113 errors across 23 files)
 `mypy app/ --ignore-missing-imports` is temporarily set to `continue-on-error: true` in `.github/workflows/ci.yml` so that pre-existing type debt does not block unit tests, RLS adversarial tests, and edge function deployments.
@@ -52,6 +52,6 @@ Full `pip install -r requirements.txt` in Docker (`python:3.11-slim`) succeeds u
 ### 5. CI Workflow Commands (Step 6)
 Once Docker install completes, verify these exact CI commands exit 0:
 ```bash
-ruff check backend/                    # ✅ Already verified locally
+ruff check backend/                    # Already verified locally
 pytest -v                              # Pending Docker completion
 ```

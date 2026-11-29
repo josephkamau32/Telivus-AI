@@ -19,7 +19,7 @@ def setup_logging() -> None:
     Configure logging for the application.
 
     In development: Uses colored console output via structlog's dev renderer.
-    In production: Uses JSON structured logging (standard in German engineering teams).
+    In production: Uses JSON structured logging (standard practice for production services).
     """
     # Set log level
     log_level = getattr(logging, settings.LOG_LEVEL.upper(), logging.INFO)

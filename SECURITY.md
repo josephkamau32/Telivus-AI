@@ -1,6 +1,6 @@
 # Security Policy — Telivus AI
 
-## 🔒 Security Architecture
+## Security Architecture
 
 ### Authentication & Authorization
 - **JWT Authentication**: Custom JWT implementation using `python-jose` + `passlib` with bcrypt hashing
@@ -42,7 +42,7 @@ All responses include hardened security headers via middleware:
 
 ---
 
-## 🚨 Security Checklist
+## Security Checklist
 
 ### Before Deployment
 - [ ] `DEBUG=False` in production environment
@@ -60,7 +60,7 @@ All responses include hardened security headers via middleware:
 
 ---
 
-## 🛡️ Security Incident Log
+## Security Incident Log
 
 ### 2026-08-15 — RLS policies missing `TO service_role` + payment-bypass INSERT policy (Critical)
 
@@ -145,7 +145,7 @@ to be already schema-qualified (`public.profiles`) before the change.
 
 ---
 
-## 📞 Reporting Vulnerabilities
+## Reporting Vulnerabilities
 
 > **Do not open public issues for security vulnerabilities.**
 
@@ -161,7 +161,7 @@ We aim to acknowledge reports within 48 hours and provide a fix timeline within 
 
 ---
 
-## 🔧 Security Tooling
+## Security Tooling
 
 | Tool | Purpose | Integration |
 |---|---|---|

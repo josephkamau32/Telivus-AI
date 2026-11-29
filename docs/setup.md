@@ -1,6 +1,6 @@
-# 🚀 Telivus AI - Quick Setup Guide
+# Telivus AI - Quick Setup Guide
 
-## Step 1: Install Backend Dependencies ⏳ IN PROGRESS
+## Step 1: Install Backend Dependencies (IN PROGRESS)
 
 ```powershell
 cd backend
@@ -70,8 +70,8 @@ ENVIRONMENT=development
 pytest -v --cov=app
 
 # Expected output:
-# ✅ 48+ tests passing
-# ✅ >80% coverage
+# 48+ tests passing
+# >80% coverage
 ```
 
 ---
@@ -122,32 +122,32 @@ docker-compose logs -f backend
 
 After setup, verify everything works:
 
-### ✅ Dependencies Installed
+### Dependencies Installed
 ```powershell
 pip list | findstr pytest
 pip list | findstr redis
 pip list | findstr jose
 ```
 
-### ✅ Pre-commit Hooks Active
+### Pre-commit Hooks Active
 ```powershell
 pre-commit --version
 git config --get core.hooksPath
 ```
 
-### ✅ Tests Pass
+### Tests Pass
 ```powershell
 pytest --version
 pytest -v
 ```
 
-### ✅ Backend Starts
+### Backend Starts
 ```powershell
 curl http://localhost:8000/health
 # Should return: {"status": "healthy", ...}
 ```
 
-### ✅ Frontend Builds
+### Frontend Builds
 ```powershell
 npm run build
 # Should complete without errors

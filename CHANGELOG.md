@@ -10,7 +10,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Planned
 - LSTM + Transformer health trajectory prediction pipeline
 - RAGAs-based RAG evaluation and benchmarking
-- Multi-language support (German / English / Swahili)
+- Multi-language support (English / Swahili)
 - GDPR-compliant data deletion endpoint
 
 ---
@@ -21,11 +21,11 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **"Try Demo" button** on Auth page for instant portfolio review access
 - **EU AI Act compliance documentation** (`docs/eu-ai-act-compliance.md`)
 - **Impact & Demo Metrics** section in README with concrete performance numbers
-- **German market readiness** section with DSGVO/on-prem deployment notes
+- **EU compliance and deployment readiness** section with GDPR/on-prem deployment notes
 - **Troubleshooting & FAQ** moved to dedicated `docs/troubleshooting.md`
 
 ### Changed
-- **README.md restructured** for 10-second recruiter scan: hero section, metrics, optimized flow
+- **README.md restructured** for quick technical review: hero section, metrics, optimized flow
 - **Backend status UX**: "Limited AI features" warning replaced with friendly "Waking up backend server…" spinner for Render free-tier cold starts
 - **API client**: Health check timeout increased from 5s → 20s with 3-retry exponential backoff
 - **SECURITY.md**: Complete rewrite — removed legacy Supabase references, aligned with current FastAPI + JWT architecture
